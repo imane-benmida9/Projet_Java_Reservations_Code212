@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -12,9 +13,9 @@ pipeline {
             }
         }
 
-        stage('Vérification Maven') {
+        stage('Verification Maven') {
             steps {
-                sh 'mvn -B clean verify'
+                bat 'mvn -B clean verify'
             }
         }
     }
